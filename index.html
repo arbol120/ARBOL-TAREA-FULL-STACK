@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>NexaWeb Solutions - Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+    
+    <script>
+        if (!localStorage.getItem('token')) {
+            window.location.href = 'login.html';
+        }
+    </script>
+</head>
+
+<body>
+
+<header>
+    <img src="logo.png" alt="Logo NexaWeb" class="logo">
+    <h1 class="logo-center">NexaWeb Solutions</h1>
+    <button onclick="cerrarSesion()" class="btn-logout">Cerrar Sesión</button>
+</header>
+
+<main>
+    <section class="info-hover">
+        <div class="card-hover">
+            <div class="servicio-btn info-top"><span>¿Quiénes somos?</span></div>
+            <div class="contenido">
+                <p>En NexaWeb Solutions, nos especializamos en ofrecer soluciones digitales innovadoras para empresas de todos los tamaños.</p>
+            </div>
+        </div>
+        <div class="card-hover">
+            <div class="servicio-btn info-top"><span>Misión</span></div>
+            <div class="contenido">
+                <p>Brindar soluciones tecnológicas accesibles y de calidad que impulsen el crecimiento digital.</p>
+            </div>
+        </div>
+        <div class="card-hover">
+            <div class="servicio-btn info-top"><span>Visión</span></div>
+            <div class="contenido">
+                <p>Ser una empresa reconocida por ofrecer servicios web confiables e innovadores.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="servicios">
+        <h2>Nuestros servicios</h2>
+        <div class="linea"></div>
+        <div class="servicios-botones">
+            <div class="servicio-btn">
+                <img src="desarrollo.png" alt="Desarrollo web">
+                <span>Desarrollo web</span>
+            </div>
+            <div class="servicio-btn">
+                <img src="diseño-web.png" alt="Diseño web">
+                <span>Diseño web</span>
+            </div>
+            <div class="servicio-btn">
+                <img src="marketing.png" alt="Marketing digital">
+                <span>Marketing digital</span>
+            </div>
+            <div class="servicio-btn">
+                <img src="soporte.png" alt="Soporte web">
+                <span>Soporte web</span>
+            </div>
+        </div>
+    </section>
+
+    <section class="proyectos">
+        <h2>Proyectos</h2>
+        <div class="linea"></div>
+        <div class="proyectos-grid">
+            <article class="proyecto-card">
+                <h4>Página web</h4>
+                <p>Desarrollo de un sitio web informativo y responsivo para una PyME.</p>
+                <a href="#">Ver proyecto</a>
+            </article>
+            <article class="proyecto-card">
+                <h4>Rediseño web</h4>
+                <p>Mejora visual y optimización de un sitio web existente.</p>
+                <a href="#">Ver rediseño</a>
+            </article>
+            <article class="proyecto-card">
+                <h4>Landing page promocional</h4>
+                <p>Creación de una landing page enfocada en campañas digitales.</p>
+                <a href="#">Ver landing page</a>
+            </article>
+        </div>
+    </section>
+</main>
+
+<div id="chat-btn" onclick="toggleChat()">💬</div>
+
+<div id="chat-window">
+    <div class="chat-header">Realizar Nuevo Pedido</div>
+    <form id="formPedido">
+        <label>Servicio deseado:</label>
+        <select id="servicioSelect">
+            <option value="Desarrollo Web">Desarrollo Web</option>
+            <option value="Soporte Técnico">Soporte Técnico</option>
+            <option value="Marketing Digital">Marketing Digital</option>
+            <option value="Diseño Web">Diseño Web</option>
+        </select>
+
+        <label>Teléfono de contacto:</label>
+        <input type="tel" id="telefonoPedido" placeholder="Ej: (xxx)-xx-xx-xxx" required>
+
+        <label>Detalles del proyecto:</label>
+        <textarea id="detallesPedido" placeholder="Explícanos brevemente qué necesitas..." required></textarea>
+        
+        <button type="submit">Enviar Solicitud</button>
+    </form>
+</div>
+
+<footer>
+    <p>© 2026 NexaWeb Solutions. Todos los derechos reservados.</p>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>

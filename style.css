@@ -1,0 +1,396 @@
+/* Estilos generales de toda la página */
+html, body {
+    height: 100%;              
+    margin: 0;                 
+    padding: 0;                
+
+    font-family: Arial, sans-serif; 
+
+    display: flex;             
+    flex-direction: column;    
+    min-height: 100vh;         
+
+    background-color: #f5f7fa; 
+}
+
+/* Estilos del encabezado */
+header {
+    position: relative;        
+    width: 100%;               
+    padding: 20px 0;           
+
+    background-color: #ffffff; 
+    text-align: center;        
+
+    box-shadow: 0 2px 8px rgba(0,0,0,0.08); 
+}
+
+/* Estilos del logo */
+.logo {
+    position: absolute;        
+    left: 20px;                
+    top: 50%;                  
+    transform: translateY(-50%);
+    width: 130px;              
+}
+
+/* Estilos del título principal */
+.logo-center {
+    font-size: 3rem;           
+    font-weight: bold;         
+    color: #1E90FF;            
+    margin: 0;
+}
+
+/* Contenedor principal del contenido */
+main {
+    flex: 1;                   
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;       
+    justify-content: flex-start;
+
+    padding-top: 40px;
+    gap: 80px;                 
+}
+
+/* Contenedor de tarjetas con efecto hover */
+.info-hover {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;           
+
+    background-color: #ffffff;
+    padding: 40px;
+    border-radius: 30px;
+
+    box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+}
+
+/* Contenedor individual de cada tarjeta */
+.card-hover {
+    position: relative;        
+}
+
+/* Botón informativo */
+.info-btn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background: linear-gradient(145deg, #1E90FF, #0b5ed7);
+    color: white;
+
+    padding: 22px 40px;
+    border-radius: 50px;
+
+    font-size: 1.4rem;
+    font-weight: bold;
+
+    cursor: pointer;
+
+    box-shadow: 0 8px 15px rgba(0,0,0,0.3);
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+/* Efecto cuando el mouse pasa por el botón */
+.info-btn:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 12px 20px rgba(0,0,0,0.4);
+}
+
+/* Contenido oculto de la tarjeta */
+.contenido {
+    position: absolute;
+    top: 100px;
+    left: 50%;
+    transform: translateX(-50%);
+
+    width: 320px;
+
+    background-color: #1E90FF;
+    color: white;
+
+    border-radius: 15px;
+    padding: 20px;
+
+    box-shadow: 0 6px 15px rgba(0,0,0,0.25);
+
+    opacity: 0;                
+    pointer-events: none;      
+
+    transition: opacity 0.3s ease, transform 0.3s ease;
+}
+
+/* Muestra el contenido al pasar el mouse */
+.card-hover:hover .contenido {
+    opacity: 1;
+    transform: translateX(-50%) translateY(10px);
+}
+
+/* Sección de servicios */
+.servicios {
+    text-align: center;
+
+    background-color: #ffffff;
+    padding: 60px 30px;
+
+    border-radius: 30px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+}
+
+/* Título de servicios */
+.servicios h2 {
+    font-size: 3rem;
+    color: #1E90FF;
+    margin-bottom: 10px;
+}
+
+/* Línea decorativa */
+.linea {
+    width: 300px;
+    height: 3px;
+
+    background-color: #1E90FF;
+
+    margin: 0 auto 50px;
+    border-radius: 5px;
+}
+
+/* Contenedor de botones de servicios */
+.servicios-botones {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+/* Botón de servicio */
+.servicio-btn {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+
+    background: linear-gradient(145deg, #1E90FF, #0b5ed7);
+    color: white;
+
+    padding: 26px 45px;
+    border-radius: 50px;
+
+    font-size: 1.2rem;
+    font-weight: bold;
+
+    cursor: pointer;
+
+    box-shadow: 0 8px 15px rgba(0,0,0,0.3);
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+/* Efecto hover del botón de servicio */
+.servicio-btn:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 12px 20px rgba(0,0,0,0.4);
+}
+
+/* Imagen dentro del botón de servicio */
+.servicio-btn img {
+    width: 100px;
+    height: 100px;
+}
+
+/* Sección de proyectos */
+.proyectos {
+    text-align: center;
+
+    background-color: #ffffff;
+    padding: 60px 30px;
+
+    border-radius: 30px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+}
+
+/* Título de proyectos */
+.proyectos h2 {
+    font-size: 3rem;
+    color: #1E90FF;
+}
+
+/* Contenedor de tarjetas de proyectos */
+.proyectos-grid {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+
+    margin-top: 40px;
+}
+
+/* Tarjeta individual de proyecto */
+.proyecto-card {
+    background-color: #f9f9f9;
+    width: 300px;
+    padding: 25px;
+
+    border-radius: 20px;
+    box-shadow: 0 6px 15px rgba(0,0,0,0.15);
+
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+/* Efecto hover de la tarjeta */
+.proyecto-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.25);
+}
+
+/* Título del proyecto */
+.proyecto-card h4 {
+    color: #1E90FF;
+    font-size: 1.5rem;
+}
+
+/* Botón del proyecto */
+.proyecto-card a {
+    display: inline-block;
+    margin-top: 15px;
+
+    text-decoration: none;
+    color: white;
+
+    background-color: #1E90FF;
+    padding: 10px 25px;
+
+    border-radius: 25px;
+    font-weight: bold;
+}
+
+/* Sección de contacto */
+.cta {
+    margin-top: 60px;
+    text-align: center;
+}
+
+/* Título de contacto */
+.cta h5 {
+    font-size: 2rem;
+    color: #1E90FF;
+    margin-bottom: 30px;
+}
+
+/* Formulario de contacto */
+.form-contacto {
+    background-color: #ffffff;
+    padding: 40px;
+
+    border-radius: 25px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+
+    width: 400px;
+    margin: 0 auto;
+}
+
+/* Etiquetas del formulario */
+.form-contacto label {
+    font-weight: bold;
+    color: #1E90FF;
+    text-align: left;
+}
+
+/* Campos del formulario */
+.form-contacto input,
+.form-contacto textarea {
+    padding: 12px 15px;
+
+    border-radius: 10px;
+    border: 1px solid #ccc;
+
+    font-size: 1rem;
+}
+
+/* Área de texto */
+.form-contacto textarea {
+    resize: none;
+    height: 120px;
+}
+
+/* Botón de enviar */
+.form-contacto button {
+    background-color: #1E90FF;
+    color: white;
+
+    border: none;
+    padding: 15px;
+
+    font-size: 1.2rem;
+    font-weight: bold;
+
+    border-radius: 30px;
+    cursor: pointer;
+
+    transition: background-color 0.3s, transform 0.3s;
+}
+
+/* Efecto hover del botón */
+.form-contacto button:hover {
+    background-color: #104E8B;
+    transform: scale(1.05);
+}
+
+/* Pie de página */
+footer {
+    background-color: #1E90FF;
+    color: white;
+    text-align: center;
+    padding: 15px 0;
+}
+
+#errorMsg {
+    background-color: #ffe6e6;
+    padding: 10px;
+    border-radius: 10px;
+    border: 1px solid #ffcccc;
+    margin-top: 15px;
+    font-size: 0.9rem;
+}
+/* Botón Flotante */
+#chat-btn {
+    position: fixed; bottom: 30px; right: 30px;
+    width: 60px; height: 60px;
+    background: linear-gradient(145deg, #1E90FF, #0b5ed7);
+    color: white; border-radius: 50%;
+    display: flex; align-items: center; justify-content: center;
+    font-size: 28px; cursor: pointer;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+    z-index: 1000; transition: transform 0.3s;
+}
+#chat-btn:hover { transform: scale(1.1); }
+
+/* Ventana de Pedido */
+#chat-window {
+    display: none; position: fixed; bottom: 100px; right: 30px;
+    width: 300px; background: white; border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.2); z-index: 1000;
+}
+.chat-header {
+    background: #1E90FF; color: white; padding: 15px;
+    border-radius: 15px 15px 0 0; font-weight: bold; text-align: center;
+}
+#formPedido { padding: 20px; display: flex; flex-direction: column; gap: 10px; }
+#formPedido select, #formPedido textarea {
+    padding: 10px; border-radius: 8px; border: 1px solid #ddd; font-family: inherit;
+}
+#formPedido button {
+    background: #1E90FF; color: white; border: none; padding: 12px;
+    border-radius: 25px; cursor: pointer; font-weight: bold;
+}
+.btn-logout {
+    position: absolute; right: 20px; top: 20px;
+    background: #f44336; color: white; border: none;
+    padding: 8px 15px; border-radius: 20px; cursor: pointer;
+}

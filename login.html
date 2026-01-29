@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Login - NexaWeb Solutions</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <img src="logo.png" alt="Logo NexaWeb" class="logo">
+    <h1 class="logo-center">NexaWeb Solutions</h1>
+</header>
+
+<main>
+    <section class="cta">
+        <h2>Acceso de Usuario</h2>
+        <div class="linea"></div>
+        
+        <form class="form-contacto" id="loginForm">
+            <label>Correo electrónico</label>
+            <input type="email" id="loginEmail" placeholder="tu@correo.com" required>
+
+            <label>Contraseña</label>
+            <input type="password" id="loginPassword" placeholder="********" required>
+
+            <button type="submit">Iniciar Sesión</button>
+            
+            <p id="errorMsg" style="color: #d9534f; font-weight: bold; margin-top: 10px; display: none;"></p>
+        </form>
+    </section>
+</main>
+
+<footer>
+    <p>© 2026 NexaWeb Solutions. Todos los derechos reservados.</p>
+</footer>
+
+<script src="auth.js"></script>
+</body>
+</html>
